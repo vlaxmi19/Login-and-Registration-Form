@@ -1,0 +1,80 @@
+
+main{
+    height: 100vh;
+    box-sizing: border-box;
+    background-color: rgb(127, 160, 150);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#first{
+    height: 450px;
+    width: 450px;
+    background-color: white;
+    border-radius: 10px;
+}
+#login{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+}
+h1{
+    text-align: center;
+    font-family: sans-serif;
+}
+p{
+    font-family: sans-serif;
+}
+::placeholder{
+    font-size: 15px;
+    padding-left: 10px;
+}
+#email>input{
+    height: 30px;
+    width: 400px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(211, 204, 204);
+
+}
+#password>input{
+    height: 30px;
+    width: 400px;
+    padding-left: 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(211, 204, 204);
+}
+#rem{
+    font-family: sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+#btn{ 
+    padding-left: 160px;
+    border: none;
+    color: purple;
+    font-family: sans-serif;
+    background-color: white;
+}
+#log-btn{
+    height: 46px;
+    width: 400px;
+    font-family: sans-serif;
+    background-color: rgb(72, 72, 235);
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 17px;
+}
+#sign-btn{
+    font-size: 15px;
+    border: none;
+    color: purple;
+    font-family: sans-serif;
+    background-color: white;
+}
